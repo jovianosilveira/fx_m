@@ -12,6 +12,8 @@
 
 Funções de Power Query, escritas na linguagem M, para colar no Excel ou no Power BI e reaproveitar. Cada arquivo `.txt` é uma função. A maioria traz a documentação embutida (nome, descrição e exemplo), que aparece quando você invoca a função.
 
+Faz parte do [ia-projetos](https://github.com/jovianosilveira/ia-projetos), o índice dos projetos abertos do Joviano Silveira.
+
 ## As funções
 
 | Função | O que faz |
