@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="capa.jpg" alt="Funções prontas de Power Query para copiar, colar e usar no Excel ou no Power BI">
+</p>
+
 # fx_m: funções prontas de Power Query
 
 [![](https://img.shields.io/badge/Autor-Joviano_Silveira-red.svg)](https://www.joviano.com/)
@@ -71,3 +75,7 @@ Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e co
 [![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
 
 <br clear="left">
+
+## Licença
+
+Código aberto, sob a [licença MIT](LICENSE): pode usar, copiar, mudar e distribuir, inclusive em projeto comercial, desde que mantenha o aviso de autoria.
